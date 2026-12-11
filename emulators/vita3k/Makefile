@@ -1,6 +1,6 @@
 PORTNAME=	vita3k
 DISTVERSIONPREFIX=	v
-DISTVERSION=	0.2.1.g20261130
+DISTVERSION=	0.2.1.g20261210
 CATEGORIES=	emulators
 
 MAINTAINER=	kenrap@FreeBSD.org
@@ -25,7 +25,7 @@ USES=		cmake compiler:c++23-lang pkgconfig qt:6 ssl xorg
 USE_GITHUB=	yes
 GH_ACCOUNT=	Vita3K
 GH_PROJECT=	Vita3K
-GH_TAGNAME=	ba1e77e529da011638e421e5093e61e10361a08a
+GH_TAGNAME=	03f2ee95168e74e2bb8a63d47d5eb8e4339ad80c
 
 GH_TUPLE=	Vita3K:LibAtrac9:82767fe3:libatrac9/external/LibAtrac9 \
 		KhronosGroup:SPIRV-Cross:d8e3e2b1:spirvcross/external/SPIRV-Cross \
